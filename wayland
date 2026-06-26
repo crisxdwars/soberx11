@@ -1,0 +1,5 @@
+#!/bin/bash
+echo " "
+echo "org.vinegarhq.Sober (Sober): Switched to Wayland."
+echo " "
+flatpak override --user --reset org.vinegarhq.Sober
