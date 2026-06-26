@@ -1,0 +1,1 @@
+flatpak override --user --socket=x11 --env=GDK_BACKEND=x11 --env=SDL_VIDEODRIVER=x11 org.vinegarhq.Sober
